@@ -1,6 +1,8 @@
 # Welcome to the wiki for the Blub API!
 
-`GET` endpoints:
+## Endpoints
+
+### `GET` endpoints:
 
 - `/user/:id`  (Auth required) ~_wip_~
   - Returns public user data of the user with the provided `id`
@@ -24,7 +26,7 @@
 - `/ping` (No Auth) ~_to review_~
   - … pretty self explanatory
 
-`POST` endpoints:
+### `POST` endpoints:
 
 - `/send/:channel` (Auth Required)
   - Fields: content ~ message string
@@ -40,7 +42,7 @@
   - Creates a new session for the user whose credentials match
   - Returns session ID
 
-`PATCH` endpoints:
+### `PATCH` endpoints:
 
 - `/message/:channel/:id` (Auth Required)
   - Fields: message update ~ update contents
